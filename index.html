@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#102b26">
+    <title>SIGOP | Governance &amp; Oversight</title>
+    <link rel="stylesheet" href="/styles.css">
+    <script type="module" src="/src/app.js"></script>
+  </head>
+  <body>
+    <div class="demo-banner">
+      <strong>DEMO ENVIRONMENT</strong>
+      <span>Sample data is stored in this browser only. Do not enter real or sensitive information.</span>
+      <button id="reset-demo" class="banner-action" type="button">Reset demo data</button>
+    </div>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <a class="brand" href="#dashboard" aria-label="SIGOP home">
+          <span class="brand-mark">S</span>
+          <span><strong>SIGOP</strong><small>STATE OVERSIGHT</small></span>
+        </a>
+        <div class="sidebar-caption">WORKSPACE</div>
+        <nav id="navigation" aria-label="Main navigation"></nav>
+        <div class="sidebar-bottom">
+          <div class="server-status"><span class="status-dot"></span><span><strong>Local demo</strong><small>No central server connection</small></span></div>
+          <div class="sidebar-foot">Rivers State reference deployment<br>Designed for every state</div>
+        </div>
+      </aside>
+      <main class="main">
+        <header class="topbar">
+          <div class="breadcrumb"><span>Workspace</span><span class="crumb-separator">/</span><strong id="page-title">Executive overview</strong></div>
+          <div class="top-actions">
+            <label class="select-label" for="role-select">VIEW AS</label>
+            <select id="role-select" aria-label="Preview role">
+              <option value="executive">Executive viewer</option>
+              <option value="oversight">Service oversight</option>
+              <option value="mdaHead">MDA head</option>
+              <option value="director">Director / unit head</option>
+              <option value="officer">Officer</option>
+              <option value="auditor">Auditor</option>
+              <option value="ict">ICT administrator</option>
+            </select>
+            <label class="select-label mda-label" for="mda-select">MDA</label>
+            <select id="mda-select" aria-label="Select MDA"></select>
+            <div class="avatar" aria-hidden="true">AD</div>
+          </div>
+        </header>
+        <section id="content" class="content" aria-live="polite"></section>
+        <footer class="footer">SIGOP · Integrated Government MDA Performance &amp; Oversight System <span>Prototype · Not for production use</span></footer>
+      </main>
+    </div>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
