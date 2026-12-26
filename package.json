@@ -1,17 +1,11 @@
 {
-  "name": "sigop_software",
-  "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "name": "sigop-local-demo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A local, non-production SIGOP workflow and dashboard demo",
+  "type": "module",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "repository": {
-    "type": "git",
-    "url": "http://localhost:26831/nkam44-lang/SIGOP_Software"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs"
+    "start": "python3 -m http.server 4173",
+    "test": "node --test"
+  }
 }
